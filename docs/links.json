@@ -605,6 +605,8 @@
     "store/releasing",
     "store/retire_app",
     "store/review_process",
+    "store/review_process/build",
+    "store/review_process/page",
     "store/reviews",
     "store/roadmap",
     "store/seasonpass",
